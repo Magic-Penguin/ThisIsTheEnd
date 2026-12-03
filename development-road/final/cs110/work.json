@@ -96,10 +96,10 @@
     "evidence": {},
     "dailyDraft": {
       "meeting": "CS110-2026-12-03",
-      "worked": "Worked with Jesse an",
-      "next": "",
+      "worked": "Used Claude and Flutterflow to prototype the app design. Now have a usable webpage, through github, that can be opened on any device by clicking the link.",
+      "next": "Work on making it a real app through the expo go process.\nMore design tweaks and additional workups for it all.",
       "blocker": "",
-      "evidence": ""
+      "evidence": "https://magic-penguin.github.io/DUFF--Final/"
     },
     "requirements": [
       {
@@ -195,6 +195,22 @@
         "next": "Familiarize myself with VSCode by researching videos and tutorials that are out there on YT and other places. More to be done with planning of course, but would like to build foundational code, that translates what we know about the app.",
         "blocker": "",
         "evidence": "https://github.com/Magic-Penguin/ThisIsTheEnd",
+        "tasks": [
+          {
+            "title": "Lead / Create & Develop",
+            "due": "2026-12-18T15:14",
+            "done": false,
+            "result": ""
+          }
+        ]
+      },
+      {
+        "date": "2026-12-03",
+        "revision": 1,
+        "worked": "Used Claude and Flutterflow to prototype the app design. Now have a usable webpage, through github, that can be opened on any device by clicking the link.",
+        "next": "Work on making it a real app through the expo go process.\nMore design tweaks and additional workups for it all.",
+        "blocker": "",
+        "evidence": "https://magic-penguin.github.io/DUFF--Final/",
         "tasks": [
           {
             "title": "Lead / Create & Develop",
