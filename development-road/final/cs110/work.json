@@ -96,8 +96,8 @@
     "evidence": {},
     "dailyDraft": {
       "meeting": "CS110-2026-12-08",
-      "worked": "Worked with Claude to further develop DUFF.",
-      "next": "",
+      "worked": "Worked with Claude to further develop DUFF. Brainstorming with Jesse to further progress DUFF's identity. \nImplemented a sing in/create account feature with Google Firebase. Working app is still accessible through github pages. Few different stylistic changes as well.",
+      "next": "Need to work on making it more accessible, getting it away from being hosted on GIT.\nAlso need to filter through the challenges/tasks to ensure we agree with them all",
       "blocker": "",
       "evidence": ""
     },
@@ -211,6 +211,22 @@
         "next": "Work on making it a real app through the expo go process.\nMore design tweaks and additional workups for it all.",
         "blocker": "",
         "evidence": "https://magic-penguin.github.io/DUFF--Final/",
+        "tasks": [
+          {
+            "title": "Lead / Create & Develop",
+            "due": "2026-12-18T15:14",
+            "done": false,
+            "result": ""
+          }
+        ]
+      },
+      {
+        "date": "2026-12-08",
+        "revision": 1,
+        "worked": "Worked with Claude to further develop DUFF. Brainstorming with Jesse to further progress DUFF's identity. \nImplemented a sing in/create account feature with Google Firebase. Working app is still accessible through github pages. Few different stylistic changes as well.",
+        "next": "Need to work on making it more accessible, getting it away from being hosted on GIT.\nAlso need to filter through the challenges/tasks to ensure we agree with them all",
+        "blocker": "",
+        "evidence": "",
         "tasks": [
           {
             "title": "Lead / Create & Develop",
