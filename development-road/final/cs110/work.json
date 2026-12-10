@@ -95,9 +95,9 @@
     },
     "evidence": {},
     "dailyDraft": {
-      "meeting": "CS110-2026-12-08",
-      "worked": "Worked with Claude to further develop DUFF. Brainstorming with Jesse to further progress DUFF's identity. \nImplemented a sing in/create account feature with Google Firebase. Working app is still accessible through github pages. Few different stylistic changes as well.",
-      "next": "Need to work on making it more accessible, getting it away from being hosted on GIT.\nAlso need to filter through the challenges/tasks to ensure we agree with them all",
+      "meeting": "CS110-2026-12-10",
+      "worked": "",
+      "next": "Refine the app icon. Add a settings menu and directory. Invite friends and track",
       "blocker": "",
       "evidence": ""
     },
