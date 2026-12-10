@@ -97,7 +97,7 @@
     "dailyDraft": {
       "meeting": "CS110-2026-12-10",
       "worked": "Refined list of challenges and added to them. Added a Privacy policy menu + a create account/sign-in feature. First versions of app icon, but still needed to change. Added the option to complete the full task after opting to and completing the \"small step\" of that specific challenge.",
-      "next": "Refine the app icon. Add a settings menu and directory. Invite friends and see progress. Limit on how many challenges can be completed per day",
+      "next": "Refine the app icon. Add a settings menu and directory. Invite friends and see progress. Limit on how many challenges can be completed per day (Give me a bonus challenge option works endlessly) - concept is geared toward one a day type of thing, but maybe more should be allowed to completed/day.",
       "blocker": "Would also like to have it be a stand alone site/app, but that seems to cost money. Do some research into a free option. It is currently accessible through GitHub pages, but that isn't professional looking enough for what DUFF wants.",
       "evidence": "https://magic-penguin.github.io/DUFF/"
     },
