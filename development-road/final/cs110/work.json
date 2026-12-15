@@ -10,12 +10,12 @@
     "selected": [
       "save",
       "modular",
-      "defense",
       "secure",
-      "external",
       "settings",
       "branch",
-      "tests"
+      "tests",
+      "research",
+      "external"
     ],
     "engine": "Unity / C#",
     "environmentTest": true,
@@ -123,22 +123,10 @@
         "evidence": "Show a module/class diagram, clear responsibilities and a change made without rewriting unrelated systems."
       },
       {
-        "id": "defense",
-        "code": "R14",
-        "title": "Architecture defense and maintenance guide",
-        "evidence": "Individually explain unfamiliar code sections, trace data flow and make a small requested change."
-      },
-      {
         "id": "secure",
         "code": "R11",
         "title": "Secure input and data handling",
         "evidence": "Document threats relevant to the project and test validation, safe error handling and protection of private data."
-      },
-      {
-        "id": "external",
-        "code": "R13",
-        "title": "External playtest and revision",
-        "evidence": "Use consented feedback from at least three testers; document problems, fixes and retest evidence."
       },
       {
         "id": "settings",
@@ -157,6 +145,18 @@
         "code": "R10",
         "title": "Automated regression tests",
         "evidence": "Run meaningful normal, boundary and failure tests. Show a defect the suite detects."
+      },
+      {
+        "id": "research",
+        "code": "R23",
+        "title": "Documented original technical investigation",
+        "evidence": "Compare credible alternatives, build and test a bounded solution and explain the resulting technical decisions."
+      },
+      {
+        "id": "external",
+        "code": "R13",
+        "title": "External playtest and revision",
+        "evidence": "Use consented feedback from at least three testers; document problems, fixes and retest evidence."
       }
     ],
     "tasks": [
