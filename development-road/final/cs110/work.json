@@ -13,7 +13,9 @@
       "defense",
       "secure",
       "external",
-      "settings"
+      "settings",
+      "branch",
+      "tests"
     ],
     "engine": "Unity / C#",
     "environmentTest": true,
@@ -143,6 +145,18 @@
         "code": "R04",
         "title": "Settings that persist",
         "evidence": "Provide useful settings, validate changes, save them and demonstrate restoration. This must extend beyond the same progress data."
+      },
+      {
+        "id": "branch",
+        "code": "R03",
+        "title": "Branching story or mission state",
+        "evidence": "Demonstrate at least two meaningful outcomes, their conditions and a state-transition test."
+      },
+      {
+        "id": "tests",
+        "code": "R10",
+        "title": "Automated regression tests",
+        "evidence": "Run meaningful normal, boundary and failure tests. Show a defect the suite detects."
       }
     ],
     "tasks": [
