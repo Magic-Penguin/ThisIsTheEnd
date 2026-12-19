@@ -131,6 +131,12 @@
         "test": "Input: Complete a challenge and answer the reflection *honestly* (the most important step).\nExpected: Based on the reflection, I will move up, remain, or possible move back down to challenges that are not so demanding.\nObserved: Well since I felt good after these challenges, DUFF assigned tougher ones that will once again push me to do something outside my comfort-zone because I became comfortable after these few completions.",
         "link": "src/engine - the logic that controls placement from the preliminary questionnaire as well as the post-challenge reflections.",
         "done": true
+      },
+      "research": {
+        "result": "A key part to the philosophy that DUFF",
+        "test": "",
+        "link": "",
+        "done": false
       }
     },
     "dailyDraft": {
