@@ -145,8 +145,8 @@
         "done": true
       },
       "tests": {
-        "result": "A command that runs, checking the files on normal use (within each of the pathways), boundaries (daily limit,",
-        "test": "",
+        "result": "A command that runs, checking the files on normal use (within each of the pathways), boundaries (daily limit, progression barrier), and failures (script text typed into fields).\nAn additional command deliberately bugs the project so they can be caught.",
+        "test": "Input: run tests when updating repo with new features\nExpected: the commands will work as intended and not find errors aside from intentional ones.\nObserved: the features works flawlessly and the bugs were identified proving the detection works properly.",
         "link": "tests folder",
         "done": true
       }
@@ -343,7 +343,7 @@
     "name": "DUFF - Do the Uncomfortable Frequently, Fearlessly",
     "mode": "team",
     "project": "DUFF",
-    "projectRepo": "",
+    "projectRepo": "https://github.com/Magic-Penguin/DUFF",
     "members": [
       {
         "name": "David Lopez",
