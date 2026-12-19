@@ -134,7 +134,7 @@
       },
       "research": {
         "result": "A key part to the philosophy that DUFF embodies is pushing users when needed and allowing users to remain in their comfort-zone when pushed too hard. We want the user to strive for completing the challenges, but not so much that it potentially causes harm. Even included the option of how hard you will be pushed in the initial questionnaire: gently, steadily, boldly. With that being said, the means behind progressing through the ladder when completing challenges. As previously mentioned, it's heavily reliant on the reflection, so users must answer truthfully, otherwise they are limiting themselves.\nCredible alternatives to the reflection are simulated users that vary in emotion when answering the reflection, and how the answers impact further progression. Users that are anxious, confident, uneasy, calm, indifferent.",
-        "test": "Input: run",
+        "test": "Input: run a simulation",
         "link": "",
         "done": true
       },
