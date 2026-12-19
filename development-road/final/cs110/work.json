@@ -107,6 +107,18 @@
         "test": "Input: Complete the questionnaire and one, or up to three challenges, then close the site. \nExpected: The site will open up in the same state that it was closed in, with the progress remaining there.\nObserved: Just that, progress continued and the user did not need to restart.",
         "link": "src/state.js file contains the saved date in localStorage",
         "done": true
+      },
+      "modular": {
+        "result": "The app is split into modules that breaks up the responsibilities so that changes in one aspect of the app do not affect the others.",
+        "test": "Input: Change a certain aspect of the app, like the name of",
+        "link": "",
+        "done": false
+      },
+      "secure": {
+        "result": "When creating an account on DUFF, the data and function is ran offsite, through Firebase, which securely stores passwords which never remain within the DUFF files.",
+        "test": "Input: Creating an account",
+        "link": "",
+        "done": false
       }
     },
     "dailyDraft": {
