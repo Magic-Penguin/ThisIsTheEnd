@@ -105,8 +105,8 @@
       "save": {
         "result": "Progress is saved when running the site from the same device, allowing for users to return and continue to challenge themselves. There is even a \"create an account\" feature that can save the progress, allowing for users to maintain progress when logging in from different devices.",
         "test": "Input: Complete the questionnaire and one, or up to three challenges, then close the site. \nExpected: The site will open up in the same state that it was closed in, with the progress remaining there.\nObserved: Just that, progress continued and the user did not need to restart.",
-        "link": "",
-        "done": false
+        "link": "src/state.js file contains the saved date in localStorage",
+        "done": true
       }
     },
     "dailyDraft": {
