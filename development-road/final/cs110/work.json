@@ -101,6 +101,12 @@
         "test": "Input: Answering the questionnaire in either, or both pathways places you in the appropriate tier based on the answers. The questionnaires are independent from one another so you may have higher tiers in one compared to the other. \nExpected: You will be placed in a tier dependent on the answers. \nObserved: Most users start toward the bottom, unless they are highly comfortable in that specific aspect.",
         "link": "within the src folder, the engine and data contain the questionnaire and challenges, as well as the logic behind where a user is placed after answering the questionnaire and how they can progress up the ladder of self-growth.",
         "done": true
+      },
+      "save": {
+        "result": "Progress is saved when running the site from the same device, allowing for users to return and continue to challenge themselves. There is even a \"create an account\" feature that can save the progress, allowing for users to maintain progress when logging in from different devices.",
+        "test": "Input: Complete the questionnaire and one, or up to three challenges, then close the site. \nExpected: The site will open up in the same state that it was closed in, with the progress remaining there.\nObserved: Just that, progress continued and the user did not need to restart.",
+        "link": "",
+        "done": false
       }
     },
     "dailyDraft": {
