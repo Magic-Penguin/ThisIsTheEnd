@@ -154,7 +154,7 @@
     "dailyDraft": {
       "meeting": "CS110-2026-12-17",
       "worked": "Final submission work, filling out the necessary information.",
-      "next": "",
+      "next": "Enjoy the rest of the year and my break before Spring Semester. Enjoy yours too Dr. Stalbert!",
       "blocker": "",
       "evidence": ""
     },
@@ -326,6 +326,22 @@
         "revision": 1,
         "worked": "Just utilized Claude to help further develop my ideas and little features that need to be worth adding, like limiting amount of challenges/day. As well as having a more dynamic ladder of challenges where you need to be comfortable enough in the reflection questions before you can move on. The idea is that you do a few challenges, and once you are okay with the comfortability, you receive \"harder\" challenges to push you further.",
         "next": "Main thing is determining how to integrate it so it becomes more accessible. App store costs money, github pages functions well, but would need to advertise the QR code to get people to add the app to their homescreen",
+        "blocker": "",
+        "evidence": "",
+        "tasks": [
+          {
+            "title": "Lead / Create & Develop",
+            "due": "2026-12-18T15:14",
+            "done": false,
+            "result": ""
+          }
+        ]
+      },
+      {
+        "date": "2026-12-17",
+        "revision": 1,
+        "worked": "Final submission work, filling out the necessary information.",
+        "next": "Enjoy the rest of the year and my break before Spring Semester. Enjoy yours too Dr. Stalbert!",
         "blocker": "",
         "evidence": "",
         "tasks": [
