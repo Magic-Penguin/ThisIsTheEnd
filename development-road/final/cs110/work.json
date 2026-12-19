@@ -121,7 +121,13 @@
         "done": true
       },
       "settings": {
-        "result": "DUFF setting contain three different features/options: Text size (a convenience feature for users that need to see DUFF better) High Contrast (For those individuals who mayhave difficulty",
+        "result": "DUFF setting contain three different features/options: Text size (a convenience feature for users that need to see DUFF better) High Contrast (For the individuals who may have difficulty seeing certain text against the cream colored background) and Challenge limit (for the users who want to face more than one challenge per day).",
+        "test": "Input: Set the text to largest and notice the change instantly.\nExpected: The text is now quite large and can be useful for those who may have trouble with vision.\nObserved: Even after closing the app and reopening, the text option is still set to largest.",
+        "link": "src/settings file - validating setting changes and saving them",
+        "done": true
+      },
+      "branch": {
+        "result": "Our mission at DUFF is to urge people to strive for a better version of themselves by assigning challenges that they can either face immediately, or pass to face a different challenge. The reflection after completed the challenge is the determining factor behind how quickly a user will progress through the ladder of growth. The philosophy is to acquaint oneself at a certain tier, meaning if a user continuously",
         "test": "",
         "link": "",
         "done": false
