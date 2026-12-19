@@ -110,7 +110,7 @@
       },
       "modular": {
         "result": "The app is split into modules that breaks up the responsibilities so that changes in one aspect of the app do not affect the others.",
-        "test": "Input: Change a certain aspect of the app, like the name of",
+        "test": "Input: Change a certain aspect of the app, how the DUFF coach will reply after the reflection.\nExpected: Only the coach.js changes while",
         "link": "",
         "done": false
       },
