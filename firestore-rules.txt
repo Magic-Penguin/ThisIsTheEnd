@@ -1,0 +1,74 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() { return request.auth != null; }
+    function pair(a, b) { return a < b ? a + '_' + b : b + '_' + a; }
+    function areFriends(a, b) { return exists(/databases/$(database)/documents/links/$(pair(a, b))); }
+    function otherOf(m) { return m[0] == request.auth.uid ? m[1] : m[0]; }
+
+    // Each signed-in person can only read and change their own saved progress
+    match /users/{userId} {
+      allow read, write: if signedIn() && request.auth.uid == userId;
+    }
+
+    // What friends can see (only after someone turns Friends on): you, and your accepted friends
+    match /profiles/{uid} {
+      allow read: if signedIn() && (request.auth.uid == uid || areFriends(request.auth.uid, uid));
+      allow create, update: if signedIn() && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['name', 'streak', 'week', 'doneDate', 'restDate', 'areas', 'code'])
+        && request.resource.data.name is string && request.resource.data.name.size() <= 40
+        && request.resource.data.streak is int && request.resource.data.streak >= 0 && request.resource.data.streak <= 9999
+        && request.resource.data.week is int && request.resource.data.week >= 0 && request.resource.data.week <= 70
+        && request.resource.data.doneDate is string && request.resource.data.doneDate.size() <= 10
+        && (!('restDate' in request.resource.data) || (request.resource.data.restDate is string && request.resource.data.restDate.size() <= 10))
+        && request.resource.data.areas is list && request.resource.data.areas.size() <= 5
+        && request.resource.data.code is string && request.resource.data.code.size() == 8;
+      allow delete: if signedIn() && request.auth.uid == uid;
+
+      // a cheer: written by a friend, readable by you
+      match /cheers/{from} {
+        allow read: if signedIn() && request.auth.uid == uid;
+        allow create, update: if signedIn() && request.auth.uid == from && areFriends(from, uid)
+          && request.resource.data.keys().hasOnly(['date', 'name'])
+          && request.resource.data.date is string && request.resource.data.date.size() <= 10
+          && request.resource.data.name is string && request.resource.data.name.size() <= 40;
+        allow delete: if signedIn() && (request.auth.uid == uid || request.auth.uid == from);
+      }
+    }
+
+    // Invite codes: anyone signed in can look up one code they have, but nobody can list them
+    match /codes/{code} {
+      allow get: if signedIn();
+      allow create: if signedIn()
+        && request.resource.data.keys().hasOnly(['uid', 'name'])
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.name is string && request.resource.data.name.size() <= 40;
+      allow update: if false;
+      allow delete: if signedIn() && resource.data.uid == request.auth.uid;
+    }
+
+    // A friend request waiting for the other person to accept. The id is "<them>_<you>".
+    match /requests/{id} {
+      allow create: if signedIn()
+        && request.resource.data.keys().hasOnly(['from', 'to', 'name'])
+        && request.resource.data.from == request.auth.uid
+        && request.resource.data.to is string && request.resource.data.to != request.auth.uid
+        && id == request.resource.data.to + '_' + request.auth.uid
+        && request.resource.data.name is string && request.resource.data.name.size() <= 40;
+      allow read, delete: if signedIn() && (resource.data.from == request.auth.uid || resource.data.to == request.auth.uid);
+    }
+
+    // Two people are friends. Only the person who was asked can create it, and only if a request exists.
+    match /links/{id} {
+      allow read: if signedIn() && request.auth.uid in resource.data.members;
+      allow create: if signedIn()
+        && request.resource.data.keys().hasOnly(['members', 'since'])
+        && request.resource.data.members.size() == 2
+        && request.auth.uid in request.resource.data.members
+        && id == pair(request.resource.data.members[0], request.resource.data.members[1])
+        && exists(/databases/$(database)/documents/requests/$(request.auth.uid + '_' + otherOf(request.resource.data.members)));
+      allow update: if false;
+      allow delete: if signedIn() && request.auth.uid in resource.data.members;
+    }
+  }
+}
