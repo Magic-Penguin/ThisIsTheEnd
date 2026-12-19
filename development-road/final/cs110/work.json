@@ -97,10 +97,10 @@
     },
     "evidence": {
       "core": {
-        "result": "DUFF is a fully functional app the is ran through GitHub Pages. It is a self-help style app that, after answering a quick questionnaire, assesses your \"level\" along the 5 pillars of growth within the app: Social Confidence, Discipline, Independence, Open-mindedness, and Adaptability. After the assessment you will then begin completed challenges that push you out of your comfort zone. DUFF offers a \"choose your pathway\" design where the user can decide between \"The Challenger\" or \"The Explorer.\" The challenger pathway is intended to push you out of your comfort-zone while the explorer is more about experience",
-        "test": "",
-        "link": "",
-        "done": false
+        "result": "DUFF is a fully functional app the is ran through GitHub Pages. It is a self-help style app that, after answering a quick questionnaire, assesses your \"level\" along the 5 pillars of growth within the app: Social Confidence, Discipline, Independence, Open-mindedness, and Adaptability. After the assessment you will then begin completed challenges that push you out of your comfort zone. DUFF offers a \"choose your pathway\" design where the user can decide between \"The Challenger\" or \"The Explorer.\" The challenger pathway is intended to push you out of your comfort-zone while the explorer is more about experiences, whether it be within the city or just within yourself.",
+        "test": "Input: Answering the questionnaire in either, or both pathways places you in the appropriate tier based on the answers. The questionnaires are independent from one another so you may have higher tiers in one compared to the other. \nExpected: You will be placed in a tier dependent on the answers. \nObserved: Most users start toward the bottom, unless they are highly comfortable in that specific aspect.",
+        "link": "within the src folder, the engine and data contain the questionnaire and challenges, as well as the logic behind where a user is placed after answering the questionnaire and how they can progress up the ladder of self-growth.",
+        "done": true
       }
     },
     "dailyDraft": {
