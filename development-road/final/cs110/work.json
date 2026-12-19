@@ -95,7 +95,14 @@
       "personal": "In my role I am the lead, thinking of ideas and helping with development.",
       "questions": "The things that need to be tested are just functionality in the beginning. UI can be changed to look better but the foundational code needs to be proper and working before all."
     },
-    "evidence": {},
+    "evidence": {
+      "core": {
+        "result": "DUFF is a fully functional app the is ran through GitHub Pages. It is a self-help style app that",
+        "test": "",
+        "link": "",
+        "done": false
+      }
+    },
     "dailyDraft": {
       "meeting": "CS110-2026-12-15",
       "worked": "Just utilized Claude to help further develop my ideas and little features that need to be worth adding, like limiting amount of challenges/day. As well as having a more dynamic ladder of challenges where you need to be comfortable enough in the reflection questions before you can move on. The idea is that you do a few challenges, and once you are okay with the comfortability, you receive \"harder\" challenges to push you further.",
