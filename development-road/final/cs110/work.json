@@ -115,8 +115,14 @@
         "done": false
       },
       "secure": {
-        "result": "When creating an account on DUFF, the data and function is ran offsite, through Firebase, which securely stores passwords which never remain within the DUFF files.",
-        "test": "Input: Creating an account",
+        "result": "When creating an account on DUFF, the data and function is ran offsite, through Firebase, which securely stores passwords.",
+        "test": "Input: Creating an account requires a name, email, and password. \nExpected: You fulfill the requirements to making the account and are good to go. \nBut now I want to delete my account for some odd reason.\nObserved: I am required to input my password once again to ensure it is the users decision and there is proper intent behind the action.\nOnce deleted, the saved data is removed and inaccessible from that point on.",
+        "link": "The src/cloud file contains the account info and the deletion function.",
+        "done": true
+      },
+      "settings": {
+        "result": "DUFF setting contain three different features/options: Text size (a convenience feature for users that need to see DUFF better) High Contrast (For those individuals who mayhave difficulty",
+        "test": "",
         "link": "",
         "done": false
       }
