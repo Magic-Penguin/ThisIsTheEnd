@@ -127,10 +127,10 @@
         "done": true
       },
       "branch": {
-        "result": "Our mission at DUFF is to urge people to strive for a better version of themselves by assigning challenges that they can either face immediately, or pass to face a different challenge. The reflection after completed the challenge is the determining factor behind how quickly a user will progress through the ladder of growth. The philosophy is to acquaint oneself at a certain tier, meaning if a user continuously",
-        "test": "",
-        "link": "",
-        "done": false
+        "result": "Our mission at DUFF is to urge people to strive for a better version of themselves by assigning challenges that they can either face immediately, or pass to face a different challenge. The reflection after completed the challenge is the determining factor behind how quickly a user will progress through the ladder of growth. The philosophy is to acquaint oneself at a certain tier, meaning if a user continuously submits to feeling nervous or uneasy AFTER completing a challenge, then they will remain at that tier for longer than a different user that feels more hyped or better about themselves. We want you to feel comfortable or at least okay in that tier before we begin pushing you further/harder.",
+        "test": "Input: Complete a challenge and answer the reflection *honestly* (the most important step).\nExpected: Based on the reflection, I will move up, remain, or possible move back down to challenges that are not so demanding.\nObserved: Well since I felt good after these challenges, DUFF assigned tougher ones that will once again push me to do something outside my comfort-zone because I became comfortable after these few completions.",
+        "link": "src/engine - the logic that controls placement from the preliminary questionnaire as well as the post-challenge reflections.",
+        "done": true
       }
     },
     "dailyDraft": {
