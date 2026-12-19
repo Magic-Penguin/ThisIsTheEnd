@@ -137,6 +137,12 @@
         "test": "",
         "link": "",
         "done": false
+      },
+      "external": {
+        "result": "I shared the link within a group chat of my cousins and our really close friends that we've all either grown up with or have known for years now. They used it mildly, just for that initial day, but some feedback I received was in regards to having friends within the app. That is what led to creating accounts and furthermore having a friends tab where you can keep one another accountable. This seems to also solve the problem of not having notifications since DUFF is not a real app, but a site. If you have a friend(s) logged onto the app then you can urge one another to complete at least one challenge for the day.  I also got the idea from my friend inadvertently to add the feature of typing your own challenge that you can face of something the user has been putting off to the side. She had been procrastinating on a task she was dreading and it sparked some inspiration to have that feature.",
+        "test": "Input: Create an account in DUFF and",
+        "link": "",
+        "done": false
       }
     },
     "dailyDraft": {
