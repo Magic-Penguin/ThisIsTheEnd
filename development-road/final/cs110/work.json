@@ -110,7 +110,7 @@
       },
       "modular": {
         "result": "The app is split into modules that breaks up the responsibilities so that changes in one aspect of the app do not affect the others.",
-        "test": "Input: Change a certain aspect of the app, how the DUFF coach will reply after the reflection.\nExpected: Only the coach.js changes while",
+        "test": "Input: Change a certain aspect of the app, how the DUFF coach will reply after the reflection.\nExpected: Only the coach.js changes while the settings, engine, data remain untouched.\nObserved: that module is changed and does not impact the others.",
         "link": "",
         "done": false
       },
@@ -133,10 +133,10 @@
         "done": true
       },
       "research": {
-        "result": "A key part to the philosophy that DUFF embodies is pushing users when needed and allowing users to remain in their comfort-zone when pushed too hard. We want the user to strive for completing the challenges, but not so much that it potentially causes harm. Even included the option of how hard you will be pushed in the initial questionnaire: gently, steadily, boldly. With that being said, the means behind progressing through the ladder when completing challenges. As previously mentioned, it's heavily reliant on the reflection, so users must answer truthfully, otherwise they are cheating themselves.",
-        "test": "",
+        "result": "A key part to the philosophy that DUFF embodies is pushing users when needed and allowing users to remain in their comfort-zone when pushed too hard. We want the user to strive for completing the challenges, but not so much that it potentially causes harm. Even included the option of how hard you will be pushed in the initial questionnaire: gently, steadily, boldly. With that being said, the means behind progressing through the ladder when completing challenges. As previously mentioned, it's heavily reliant on the reflection, so users must answer truthfully, otherwise they are limiting themselves.\nCredible alternatives to the reflection are simulated users that vary in emotion when answering the reflection, and how the answers impact further progression. Users that are anxious, confident, uneasy, calm, indifferent.",
+        "test": "Input: run",
         "link": "",
-        "done": false
+        "done": true
       },
       "external": {
         "result": "I shared the link within a group chat of my cousins and our really close friends that we've all either grown up with or have known for years now. They used it mildly, just for that initial day, but some feedback I received was in regards to having friends within the app. That is what led to creating accounts and furthermore having a friends tab where you can keep one another accountable. This seems to also solve the problem of not having notifications since DUFF is not a real app, but a site. If you have a friend(s) logged onto the app then you can urge one another to complete at least one challenge for the day.  I also got the idea from my friend inadvertently to add the feature of typing your own challenge that you can face of something the user has been putting off to the side. She had been procrastinating on a task she was dreading and it sparked some inspiration to have that feature.",
